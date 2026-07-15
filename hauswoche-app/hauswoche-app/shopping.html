@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Haushalts-Quest — Einkaufsliste</title>
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/shopping.css" />
+</head>
+<body>
+  <div id="gamenav" class="gamenav"></div>
+
+  <div class="page-wrap">
+    <h1 class="page-title">🛒 Einkaufsliste</h1>
+
+    <section class="pixel-panel mt-24">
+      <form id="itemForm" class="flex gap-12">
+        <input class="input" type="text" id="itemText" placeholder="z.B. Milch" required style="flex:1;" />
+        <button type="submit" class="btn btn--secondary">+ Hinzufügen</button>
+      </form>
+
+      <div id="itemList" class="item-list mt-24">
+        <p class="spinner-text">LADE LISTE...</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/shopping.js"></script>
+</body>
+</html>

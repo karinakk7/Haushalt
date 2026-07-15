@@ -1,0 +1,38 @@
+.item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-bg-alt);
+  border: 2px solid var(--color-border);
+  padding: 10px 12px;
+}
+
+.item-row input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--color-success);
+}
+
+.item-row__text {
+  flex: 1;
+  font-size: 1.15rem;
+}
+
+.item-row.checked .item-row__text {
+  text-decoration: line-through;
+  color: var(--color-text-dim);
+}
+
+.item-row__delete {
+  background: none;
+  border: none;
+  color: var(--color-accent);
+  cursor: pointer;
+  font-size: 1.1rem;
+}

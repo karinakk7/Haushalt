@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Haushalts-Quest — Charaktererstellung</title>
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/landing.css" />
+</head>
+<body class="landing-body">
+
+  <div class="page-wrap">
+    <header class="landing-header">
+      <h1 class="landing-title">HAUSHALTS<br />QUEST</h1>
+      <p class="landing-subtitle text-dim">Erledige Hausarbeit. Sammle Good Noodles. Werde Champion.</p>
+    </header>
+
+    <div id="slots" class="slots"></div>
+
+    <div class="text-center mt-32">
+      <button id="startBtn" class="btn" disabled>▶ Ins Spiel starten</button>
+    </div>
+  </div>
+
+  <!-- Templates -->
+  <template id="tpl-form">
+    <form class="pixel-panel char-form" data-slot="">
+      <h3 class="slot-heading"></h3>
+      <label>Gamertag</label>
+      <input class="input" type="text" name="gamertag" maxlength="20" required placeholder="z.B. PixelKnight99" />
+
+      <label class="mt-16">Profilbild (optional)</label>
+      <input class="input avatar-input" type="file" name="avatar" accept="image/*" />
+
+      <button type="submit" class="btn btn--secondary mt-16">Charakter erstellen</button>
+      <p class="form-status text-dim mt-16"></p>
+    </form>
+  </template>
+
+  <template id="tpl-card">
+    <div class="pixel-panel char-card">
+      <img class="avatar char-card__avatar" src="" alt="Avatar" />
+      <div>
+        <p class="badge">SPIELER <span class="slot-num"></span></p>
+        <h3 class="char-card__name"></h3>
+      </div>
+    </div>
+  </template>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

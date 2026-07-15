@@ -1,0 +1,31 @@
+/* ==========================================================
+   DESIGN TOKENS — 8-Bit / NES Retro Theme
+   ========================================================== */
+:root {
+  /* Farben */
+  --color-bg: #0d0d1a;
+  --color-bg-alt: #14142b;
+  --color-panel: #1b1b3a;
+  --color-panel-light: #262650;
+  --color-border: #eaeaea;
+  --color-text: #eaeaea;
+  --color-text-dim: #9a9ac2;
+
+  --color-primary: #f7d51d;   /* Good Noodle Gold */
+  --color-secondary: #3ec9d6; /* Cyan */
+  --color-accent: #e94560;    /* NES Rot */
+  --color-success: #5cd65c;
+  --color-crown: #ffd700;
+  --color-p1: #3ec9d6;        /* Charakter 1 Akzent */
+  --color-p2: #e94560;        /* Charakter 2 Akzent */
+
+  /* Typografie */
+  --font-display: 'Press Start 2P', monospace;
+  --font-body: 'VT323', monospace;
+
+  /* Sonstiges */
+  --pixel: 4px;
+  --shadow-hard: 4px 4px 0 #000;
+  --shadow-hard-lg: 6px 6px 0 #000;
+  --radius: 0px; /* echte Pixel-Optik -> keine Rundungen */
+}

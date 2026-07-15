@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Haushalts-Quest — Spiel</title>
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+  <div id="gamenav" class="gamenav"></div>
+
+  <div class="page-wrap">
+
+    <!-- Punktestände -->
+    <div id="scoreboard" class="scoreboard">
+      <p class="spinner-text">LADE SPIELSTAND...</p>
+    </div>
+
+    <!-- Aufgaben abhaken -->
+    <section class="pixel-panel mt-24">
+      <h2 class="section-title">📋 Aufgaben erledigen</h2>
+      <div id="taskActionList" class="task-action-list">
+        <p class="spinner-text">LADE AUFGABEN...</p>
+      </div>
+    </section>
+
+    <!-- Letzte Aktivitäten -->
+    <section class="pixel-panel mt-24">
+      <h2 class="section-title">🕹 Letzte Aktivitäten</h2>
+      <div id="activityLog" class="activity-log"></div>
+    </section>
+
+    <!-- Punkte-Legende (aufklappbar) -->
+    <details class="pixel-panel mt-24" id="legendPanel">
+      <summary class="section-title legend-summary">📖 Punkte-Legende &amp; Aufgaben verwalten</summary>
+
+      <table class="legend-table mt-16" id="legendTable">
+        <thead>
+          <tr><th>Aufgabe</th><th>Punkte</th><th>Typ</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <form id="newTaskForm" class="new-task-form mt-24">
+        <h3 class="slot-heading">+ Neue Sonder-Aufgabe hinzufügen</h3>
+        <div class="flex wrap gap-12 mt-16">
+          <input class="input" type="text" id="newTaskName" placeholder="Aufgabenname" required style="flex:2;min-width:180px;" />
+          <input class="input" type="number" id="newTaskPoints" placeholder="Punkte" min="1" max="99" required style="flex:1;min-width:100px;" />
+          <button type="submit" class="btn btn--secondary">Hinzufügen</button>
+        </div>
+      </form>
+    </details>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

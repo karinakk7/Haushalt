@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Haushalts-Quest — Reminder</title>
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/reminders.css" />
+</head>
+<body>
+  <div id="gamenav" class="gamenav"></div>
+
+  <div class="page-wrap">
+    <h1 class="page-title">🔔 Reminder</h1>
+
+    <section class="pixel-panel mt-24">
+      <form id="reminderForm" class="flex wrap gap-12">
+        <input class="input" type="text" id="reminderText" placeholder="Woran soll erinnert werden?" required style="flex:2;min-width:180px;" />
+        <input class="input" type="date" id="reminderDate" style="flex:1;min-width:150px;" />
+        <button type="submit" class="btn btn--secondary">+ Hinzufügen</button>
+      </form>
+
+      <div id="reminderList" class="reminder-list mt-24">
+        <p class="spinner-text">LADE REMINDER...</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reminders.js"></script>
+</body>
+</html>
